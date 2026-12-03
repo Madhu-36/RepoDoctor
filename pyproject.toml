@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repodoctor"
+version = "0.1.0"
+description = "Zero-dependency repository health, CI, and secret-hygiene scanner."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Madhu-36" },
+]
+keywords = ["security", "secrets", "ci", "linter", "cli", "audit"]
+
+[project.urls]
+Homepage = "https://github.com/Madhu-36/RepoDoctor"
+Repository = "https://github.com/Madhu-36/RepoDoctor"
+
+[project.scripts]
+repodoctor = "repodoctor.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["repodoctor*"]
